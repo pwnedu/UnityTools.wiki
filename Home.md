@@ -4,8 +4,10 @@
 
 ### A Collection of Simple Tools for Unity
 
-* Custom Attributes
-* Custom Hierarchy
-* Custom Project View
-* My Notes
+* Custom Inspector Attributes
+* Custom Console Window
+* Custom Hierarchy Window
+* Custom Project Window
+* My Notes Application
 
+Coming Soon: Project Setup Helper
